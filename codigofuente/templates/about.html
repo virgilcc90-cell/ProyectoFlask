@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lan="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    
+        <title>Equipo de barberia</title>
+         <link rel="stylesheet" href="{{ url_for('static', filename='about.css') }}">
+
+    </head>
+    <body>
+
+<!-- Button trigger modal -->
+<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+"Conoce mas"
+</button>
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Origenes del caramelo de barberia</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+      "Decubre el origen del caramelo de barberia (Barber pole)"
+      <a href="/more/">Continua</a>
+      </div>
+      </div>
+      </div>
+      </div>
+<h1>Herramientas: Antiguas y Modernas</h1>
+<h2>Antiguas-Epoca Cirujanos-Barberos</h2>
+<h3>Algunas de las herramientas utilizadas eran...</h3>
+<p>*Navaja de afeitar de hoja unica. <br>*Brocha y jabon para generar espuma. <br>*Cortadora manual. <br>*Piedra de afilar y correa de cuero para pulir filo de la navaja.</p>
+
+<div class="contenedor-flex">
+<img src="{{ url_for('static', filename='vintagetools.jpg') }}" alt="Barbero">
+</div>
+
+<div class="card" style="width: 18rem;">
+  <img src="{{ url_for('static', filename='vintagetools2.jpg') }}" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Herramientas antiguas</h5>
+    <p class="card-text">Entre 1850 y 1890, el barbero serbio Nikola Bizumić inventó la maquinilla de cortar pelo manual.Estas requerían una fuerte presión para mover las cuchillas internas y cortaban el cabello lentamente. .</p>
+  </div>
+</div>
+
+<h2>Herramientas modernas</h2>
+<p>*Maquinas de corte electricas alambricas e inalambricas. <br>*Trimmers para perfilar lineas y barba. <br>*Tijeras de filo dulce. <br>*Secadora de cabello. <br>También se utilizan peines y cepillos de materiales duraderos, <br>así como productos para el afeitado y cuidado de la barba como aceites, <br>bálsamos y aftershave. </p>
+
+<div class="contenedor-flex">
+<img src="{{ url_for('static', filename='Moderntools.jpg') }}" alt="BarberiaActual">
+</div>
+
+</body>
+</html>

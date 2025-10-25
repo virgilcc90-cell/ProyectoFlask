@@ -1,0 +1,27 @@
+body{
+    background-color: wheat;
+    font-family: 'Roboto';
+}
+
+.contenedor-flex{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h1, h2, p{
+    text-align: center;
+}
+
+h1{
+    color: maroon;
+}
+
+h2{
+    color: maroon;
+}
+
+p{
+    color: darkslategrey;
+    font-size: 22px;
+}

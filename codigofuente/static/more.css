@@ -1,0 +1,20 @@
+body{
+    background-color: darksalmon;
+    font-family: 'Roboto';
+}
+h1, h2{
+    color:maroon;
+}
+h1, h2, p{
+    text-align: center;
+}
+p{
+    color: darkslategray;
+    font-size: 22px;
+}
+
+.contenedor-flex{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

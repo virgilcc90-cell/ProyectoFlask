@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        <title>HISTORIA DE LA BARBERIA</title>
+    
+        <link rel="stylesheet" href="{{ url_for('static', filename='home.css') }}">
+
+    </head>
+    <body>
+        
+<!-- Button trigger modal -->
+<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+¿Quieres saber mas?
+</button>
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Herramientas de barberia</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+      "Veamos las herramientas utilizadas"
+      <a href="/about/">Conocer mas</a>
+      </div>
+
+    </div>
+  </div>
+</div>
+    
+    </div>
+  </div>
+</div>
+<h1>Barberia en la historia</h1>
+<h2>Historia y origenes de la barberia</h2>
+<p>La barbería tiene raíces muy antiguas. <br>En la Edad Media, los barberos no solo cortaban el cabello y afeitaban, <br>sino que también realizaban procedimientos médicos como extracciones dentales <br>y extracción de sangre para tratar enfermedades.</p>
+
+<div class="contenedor-flex">
+<img src="{{ url_for('static', filename='barbero-cirujano.jpg') }}" alt="Barbero">
+</div>
+
+<p>Concepto Interesante: El barbero era una figura central y dual en la comunidad, <br>fungiendo como estilista y médico menor. <br>Los barberos eran diestros en su oficios y <br>por consiguiente hábiles en el manejo de la navaja de afeitar. Algunos barberos realizaban practicas <br>que pueden considerarse de cirugía menor como: purgar abscesos superficiales, <br>arreglaban luxaciones, extraían dientes, aplicaban ventosas y enemas.</p>
+<div class="contenedor-flex">
+<img src="{{ url_for('static', filename='Barberocirujanoantiguo.jpg') }}" alt="BarberoAntiguedad">
+</div>
+
+</body>
+</html>
